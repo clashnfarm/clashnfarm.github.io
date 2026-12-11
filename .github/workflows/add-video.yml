@@ -1,0 +1,58 @@
+name: Add New Video
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: YouTube video URL
+        required: true
+        type: string
+      category:
+        description: Video category
+        type: choice
+        required: true
+        options:
+          - "Coin Making"
+          - "XP and Level Up"
+          - "Barn and Silo Expansion"
+          - "Baby Farm"
+          - "Derby"
+          - "Fishing"
+          - "Farm Helpers"
+          - "Hay Day Tips and Tricks"
+          - "Events and Updates"
+          - "Livestreams"
+          - "Vouchers"
+      featured:
+        description: Featured on Home
+        type: choice
+        required: true
+        options:
+          - "No"
+          - "Yes"
+      title:
+        description: Optional title override
+        type: string
+      description:
+        description: Optional description
+        type: string
+      publication_date:
+        description: Fallback publication date (YYYY-MM-DD)
+        type: string
+permissions: {}
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/update-catalog.yml
+    with:
+      operation: add
+    secrets:
+      youtube_key: ${{ secrets.YOUTUBE_API_KEY }}
+  publish:
+    needs: update
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

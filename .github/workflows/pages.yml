@@ -1,0 +1,43 @@
+name: Publish Pages
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions: {}
+concurrency:
+  group: clashnfarm-pages
+  cancel-in-progress: false
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: node templates/build.mjs
+      - run: python templates/check.py
+      - name: Stage public files only
+        run: |
+          mkdir _site
+          cp -r assets about contact videos index.html 404.html sitemap.xml robots.txt .nojekyll google91bc2ec1ceb7f1e8.html _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy Pages
+        id: publish
+        uses: actions/deploy-pages@v4

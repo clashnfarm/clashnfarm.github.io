@@ -1,0 +1,40 @@
+name: Update video catalog
+on:
+  workflow_call:
+    inputs:
+      operation:
+        required: true
+        type: string
+    secrets:
+      youtube_key:
+        required: false
+permissions: {}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: clashnfarm-catalog
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify video and update catalog
+        env:
+          OPERATION: ${{ inputs.operation }}
+          YOUTUBE_API_KEY: ${{ secrets.youtube_key }}
+        run: python .github/scripts/manage.py "$OPERATION"
+      - run: node templates/build.mjs
+      - run: python templates/check.py
+      - name: Commit validated changes
+        env:
+          OPERATION: ${{ inputs.operation }}
+        run: |
+          git add -- data/videos.json index.html videos/index.html
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Video catalog: $OPERATION video"
+            git push origin HEAD:main
+          fi

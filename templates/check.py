@@ -33,6 +33,9 @@ class Page(HTMLParser):
 
 pages, canonical, descriptions, titles = {}, set(), set(), set()
 for file in ROOT.rglob("*.html"):
+    if file.parent == ROOT and file.name == "google91bc2ec1ceb7f1e8.html":
+        assert file.read_text().strip() == "google-site-verification: " + file.name
+        continue
     p = Page()
     p.feed(file.read_text(encoding="utf-8"))
     url = BASE + file.relative_to(ROOT).as_posix().removesuffix("index.html")
@@ -66,4 +69,5 @@ for url,p in pages.items():
 sitemap = ElementTree.parse(ROOT/"sitemap.xml")
 assert canonical == {n.text for n in sitemap.findall(".//{*}loc")}
 print(f"{len(pages)} pages and {len(canonical)} sitemap entries passed link, metadata and JSON-LD checks.")
+
 

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clashnfarm.github.io/sitemap.xml

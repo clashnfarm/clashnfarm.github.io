@@ -1,0 +1,797 @@
+{
+  "categories": [
+    "Coin Making",
+    "XP and Level Up",
+    "Barn and Silo Expansion",
+    "Baby Farm",
+    "Derby",
+    "Fishing",
+    "Farm Helpers",
+    "Hay Day Tips and Tricks",
+    "Events and Updates",
+    "Livestreams",
+    "Vouchers"
+  ],
+  "videos": [
+    {
+      "id": "az_37BASToE",
+      "title": "Hay Day Coin Guide 2026 🌾 | 6 BEST Tips & Tricks to Get Millions Fast!",
+      "category": "Coin Making",
+      "uploadDate": "2025-09-10T07:37:54-07:00",
+      "featured": true,
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Six coin-making tips for Hay Day."
+    },
+    {
+      "id": "Mi0hM-zwe6c",
+      "title": "Hay Day Fast XP Guide 2026 🚀 | 11 PRO Tips to Level Up Faster!",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-12-27T02:55:05-08:00",
+      "featured": true,
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Eleven tips for gaining XP and leveling up."
+    },
+    {
+      "id": "JQVGdv0rp7M",
+      "title": "Hay Day Expansion Guide 2026 🚜 | 10 PRO Ways to Get Tools FAST! | Secret Methods",
+      "category": "Barn and Silo Expansion",
+      "uploadDate": "2026-01-08T02:09:10-08:00",
+      "featured": true,
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Ten ways to collect expansion tools."
+    },
+    {
+      "id": "BeUe1eA1ItI",
+      "title": "Claim 100 FREE Golden Keys NOW! 🔑 Hay Day Free Rewards",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-11T07:49:16-08:00",
+      "description": "Claim 100 FREE Golden Keys in Hay Day! 🔑"
+    },
+    {
+      "id": "cIP3lCFJTJc",
+      "title": "NEW REDEEM CODE+2 NEW EVENTS  ! 🎁 Claim FREE Decorations & Rewards | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-11T02:58:30-08:00",
+      "description": "Two brand-new events and amazing FREE rewards are waiting for you in Hay Day! 🎄🎁"
+    },
+    {
+      "id": "t-ARt-bBAE4",
+      "title": "🎁 CLAIM THESE FREE REWARDS NOW! Link in Description | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-11T00:27:36-08:00",
+      "description": "🎁 Claim these awesome FREE rewards in Hay Day now! 😍"
+    },
+    {
+      "id": "wCaAWapo0SI",
+      "title": "🔴 HOW DIFFICULT ARE THE NEW EVENTS? Farm Together Event Discussion & prep | Hay Day LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-12-10T20:47:36-08:00",
+      "description": "Welcome back to ClashNFarm! ❤️"
+    },
+    {
+      "id": "vM1NMe25CB8",
+      "title": "🎁 NEW REDEEM CODE! CLAIM A FREE 1-STAR FESTIVE CRATE! | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-10T00:22:41-08:00",
+      "description": "A new redeem code is here! 🎉"
+    },
+    {
+      "id": "Yv0lZkS63q4",
+      "title": "ALL 10 WAYS to Collect Christmas Helpers in Hay Day! 🎄 | Complete your book now",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-09T03:24:51-08:00",
+      "description": "Want to collect all 10 Christmas creatures in Hay Day and earn more seasonal ingredients and Christmas gifts? 🎄🎁"
+    },
+    {
+      "id": "3sP8qakvd8U",
+      "title": "🔴 GLOBAL FISHING EVENT! Can We Catch ALL Legendary Fish? | HAY DAY LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-12-08T20:33:55-08:00",
+      "description": "Welcome back to Clash N Farm! ❤️"
+    },
+    {
+      "id": "3zJ5-eg8bYA",
+      "title": "🔴 NEW HAY DAY UPDATE IS HERE! Maintenance Break & Testing New Features LIVE!",
+      "category": "Livestreams",
+      "uploadDate": "2026-12-07T21:03:07-08:00",
+      "description": "The December update is finally here! 🎉"
+    },
+    {
+      "id": "rEWRFzZ6rbM",
+      "title": "🔴 PREPARING FOR THE NEW UPDATE & SUNDAY NIGHT CHILL! | Hay Day LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-12-06T23:16:06-08:00",
+      "description": "Welcome back to Clash N Farm! ❤️"
+    },
+    {
+      "id": "m7ZNKX-9nnQ",
+      "title": "🆕 NEW UPDATE TALK | LETS PREPARE FOR NEW UPDATE ! | HAY DAY LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-12-05T19:07:04-08:00",
+      "description": "Welcome back to Clash N Farm! ❤️"
+    },
+    {
+      "id": "1yNZH6fvWDk",
+      "title": "🎁 NEW REDEEM CODE! CLAIM THIS BEAUTIFUL FREE DECORATION! 😍 | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-04T01:38:35-08:00",
+      "description": "beautiful FREE decoration is waiting for you in Hay Day! 🎁❤️"
+    },
+    {
+      "id": "VSUAgN8lb4Y",
+      "title": "🌾 COUNTY FAIR & DERBY GRIND! Let's Play Together! | HAY DAY LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-12-03T19:28:31-08:00",
+      "description": "Welcome back to Clash N Farm! ❤️"
+    },
+    {
+      "id": "q-qsHRAVEAk",
+      "title": "🐝 BEE OF HARMONY GIVEAWAY + BEAUTIFUL DESIGN IDEA! 😍 | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-02T08:56:17-08:00",
+      "description": "Want to win the beautiful Bee of Harmony decoration? 🐝🎁"
+    },
+    {
+      "id": "7PkDQqHrX0k",
+      "title": "🎁 NEW REDEEM CODE! CLAIM 100 FREE HOLLY NOW! 🎄 | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-12-02T06:30:10-08:00",
+      "description": "Get 100 FREE Holly in Hay Day using this redeem code! 🎄🎁"
+    },
+    {
+      "id": "e7E7jdkRPuY",
+      "title": "Complete Angus Guide in Hay Day! How to Get More Pearls & Save Diamonds",
+      "category": "Farm Helpers",
+      "uploadDate": "2026-12-02T04:10:45-08:00",
+      "playlistId": "PLJ9Yzpzz-XuI",
+      "description": "Is Angus worth your diamonds in Hay Day? In this complete beginner-to-advanced Angus guide, I'll explain everything you need to know about the third Farm Helper and share my strategies for collecting more Mussels and Pearls!"
+    },
+    {
+      "id": "sICY3aM_XkE",
+      "title": "🎨 DESIGN FESTIVAL WRAP-UP + TASK EVENT & GIVEAWAYS! 🎁 | HAY DAY LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-11-28T17:10:00-08:00",
+      "description": "Welcome back to Clash N Farm! ❤️"
+    },
+    {
+      "id": "yQeImSLaogE",
+      "title": "Best Ernest Guide in Hay Day! Production & Storage Strategy",
+      "category": "Farm Helpers",
+      "uploadDate": "2026-11-26T03:08:49-08:00",
+      "playlistId": "PLJ9Yzpzz-XuI",
+      "description": "Want to get the most out of Ernest, the second farm helper in Hay Day? 🌾"
+    },
+    {
+      "id": "ynSYIw10CL8",
+      "title": "🎁 FARM PASS GIVEAWAY! REFILLING MY BARN AFTER GLOBAL TRUCK EVENT! | HAY DAY LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-11-25T18:40:19-08:00",
+      "description": "Welcome to Clash N Farm! ❤️"
+    },
+    {
+      "id": "qHAwTYvFTDE",
+      "title": "Gold Rush & Smelter Swap Events! 2 Important Hay Day Tricks",
+      "category": "Events and Updates",
+      "uploadDate": "2026-11-23T01:52:32-08:00",
+      "description": "Two important Hay Day events are here! Get your smelters and jewellery machines ready, use this simple trick for the Gold Rush coin task, and take advantage of the Smelter Swap Event to collect upgrade materials."
+    },
+    {
+      "id": "3OyTb0o0eqY",
+      "title": "🔴 GLOBAL BOAT EVENT LIVE! 🚢🌍 How many boats i can send ?? | Hay Day",
+      "category": "Livestreams",
+      "uploadDate": "2026-11-22T09:07:21-08:00",
+      "description": "🚢 Hey Farmers! Welcome back to Clash N Farm!"
+    },
+    {
+      "id": "y3I9k6i9YPc",
+      "title": "🔴 GLOBAL BOAT EVENT LIVE! 🚢🌍 How many boats i can send ?? | Hay Day",
+      "category": "Livestreams",
+      "uploadDate": "2026-11-21T18:42:57-08:00",
+      "description": "🚢 Hey Farmers! Welcome back to Clash N Farm!"
+    },
+    {
+      "id": "vx5la-bvVd4",
+      "title": "🔴 GLOBAL BOAT EVENT LIVE! 🚢🌍 How many boats i can send ?? | Hay Day",
+      "category": "Livestreams",
+      "uploadDate": "2026-11-21T14:57:55-08:00",
+      "description": "🚢 Hey Farmers! Welcome back to Clash N Farm!"
+    },
+    {
+      "id": "upMogTBvr3k",
+      "title": "🔴 COUNTY FAIR LAST DAY! 🎁 Playing Tiny Sail ⛵ | Hay Day LIVE",
+      "category": "Livestreams",
+      "uploadDate": "2026-11-20T18:32:30-08:00",
+      "description": "🚜 Hey Farmers! Welcome back to Clash N Farm!"
+    },
+    {
+      "id": "SpMhtoTboJU",
+      "title": "🌹 Best Rose Guide in Hay Day! Animal Feeding & Barn Strategy",
+      "category": "Farm Helpers",
+      "uploadDate": "2026-11-19T05:05:13-08:00",
+      "playlistId": "PLJ9Yzpzz-XuI",
+      "description": "Want to get the most out of Rose, your animal farm helper in Hay Day? 🌹"
+    },
+    {
+      "id": "WLXyWZaMk5A",
+      "title": "🦏 ALL 8 WAYS TO COLLECT RHINOS in HAY DAY! | Rhino Chain Event Guide",
+      "category": "Events and Updates",
+      "uploadDate": "2026-11-11T02:25:38-08:00",
+      "description": "🦏 Hey Farmers! Want to collect more rhinos during the Rhino Chain Event in Hay Day?"
+    },
+    {
+      "id": "1qn2GqX_k9w",
+      "title": "🎁 MYSTERY DECORATIONS in HAY DAY!",
+      "category": "Events and Updates",
+      "uploadDate": "2026-11-09T03:00:31-08:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "🚜 Hey Farmers! Have you discovered all the Mystery Decorations in Hay Day?"
+    },
+    {
+      "id": "pE3cdT1IqY4",
+      "title": "🎟️ SECRET VOUCHER TRICK in Hay Day! Get More Vouchers Using Your Baby Farm!",
+      "category": "Vouchers",
+      "uploadDate": "2026-11-04T07:38:04-08:00",
+      "playlistId": "PLIB4DUS-DnoU",
+      "description": "🚜 Hey Farmers! Did you know you can use your Baby Farm to make collecting vouchers in Hay Day smarter?"
+    },
+    {
+      "id": "QnTZQGfDvA0",
+      "title": "Hay Day November Update| NEW Rhinos, Decorations & Black Friday Teaser! 😱  | Dairy News",
+      "category": "Events and Updates",
+      "uploadDate": "2026-10-31T03:25:00-07:00",
+      "description": "🚨 A NEW Hay Day update is here, and there are some exciting things to discover!"
+    },
+    {
+      "id": "FlvSFAyj_zA",
+      "title": "🌾 Two Finger Wheating in Hay Day | Fast Wheating Method",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-10-30T05:35:45-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Hey, farmers! 🌾❤️"
+    },
+    {
+      "id": "SDwDdeGt0P4",
+      "title": "🎃 Hay Day Halloween Farm Decoration Review! 👻",
+      "category": "Events and Updates",
+      "uploadDate": "2026-10-28T08:31:10-07:00",
+      "description": "🎃 Hey, farmers! 👻"
+    },
+    {
+      "id": "CO8vLhEvXHM",
+      "title": "🤫 Secret Greg Trick in Hay Day | Get More Tools Daily! 🌾",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-10-23T04:30:12-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "🌾 Did you know Greg can help you get more tools in Hay Day? 👀 In this video, discover the secret Greg trick and learn how to make the most of his farm to collect useful tools!"
+    },
+    {
+      "id": "PA-sV6aXouQ",
+      "title": "🕯️ How to Get 40 Spirit Candles for FREE in Hay Day! 👻🎃",
+      "category": "Events and Updates",
+      "uploadDate": "2026-10-17T01:24:13-07:00",
+      "description": "Hey farmers! 👨‍🌾❤️"
+    },
+    {
+      "id": "IRT_ITTd_Ys",
+      "title": "📖 HAY DAY DECORATION BOOK: THE COMPLETE GUIDE! 🎁 ALL REWARDS EXPLAINED",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-10-12T06:41:32-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Welcome back to Clash N Farm! 🌾❤️"
+    },
+    {
+      "id": "RAE4mNwj4Qc",
+      "title": "👻 HOW TO FIND ALL 10 GHOSTS! 👻 COMPLETE GHOST GUIDE | Hay Day Halloween 2026",
+      "category": "Events and Updates",
+      "uploadDate": "2026-10-06T15:43:37-07:00",
+      "description": "Hey Farmers! 👨‍🌾❤️"
+    },
+    {
+      "id": "euEjNezT0dY",
+      "title": "🎃 HALLOWEEN 2026 UPDATE IS HERE! 👻 EVERYTHING IN UNDER 2 MINUTES | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-10-05T01:35:16-07:00",
+      "description": "The Halloween 2026 Update is HERE! 🎃👻"
+    },
+    {
+      "id": "EkgRc6ZeIo8",
+      "title": "🏪 HOW TO UNLOCK MORE ROADSIDE SHOP SLOTS FOR FREE! 💎 | Hay Day",
+      "category": "Events and Updates",
+      "uploadDate": "2026-10-02T06:31:22-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Running out of Roadside Shop slots? 🏪😱"
+    },
+    {
+      "id": "m2SVXX0l_ps",
+      "title": "Access ALL Your Baby Farms Instantly! 😱 | Hay Day Trick",
+      "category": "Baby Farm",
+      "uploadDate": "2026-09-24T04:30:18-07:00",
+      "playlistId": "PLB9a3_L-4opg",
+      "description": "🌾 ACCESS ALL YOUR BABY FARMS INSTANTLY!"
+    },
+    {
+      "id": "34B4pz60xbc",
+      "title": "The Most Underrated Thing in Hay Day — Complete Truck Guide 2026",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-09-14T04:30:20-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU"
+    },
+    {
+      "id": "_gIKa3aywvE",
+      "title": "🎉 GIVEAWAY WINNERS ARE HERE! 🏆 + NEW HAY DAY GIVEAWAY! 🎁",
+      "category": "Events and Updates",
+      "uploadDate": "2026-08-19T04:19:30-07:00",
+      "description": "🎉 Hay Day Giveaway Winners Announcement!"
+    },
+    {
+      "id": "zZJAxDMnp-E",
+      "title": "You Are Using Tom Wrong — The Complete Hay Day Tom Strategy 2026",
+      "category": "Farm Helpers",
+      "uploadDate": "2026-08-11T05:00:16-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU"
+    },
+    {
+      "id": "ExO9uWNzFVg",
+      "title": "99% of Hay Day Players Make These 10 Mistakes! 😱",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-07-06T04:47:09-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "🚨 Are you making these Hay Day mistakes without realizing it?"
+    },
+    {
+      "id": "aJqFqtomQyA",
+      "title": "Hay Day Coin Guide Level 1 to 100 — Never Go Broke Again 2026",
+      "category": "Coin Making",
+      "uploadDate": "2026-06-29T05:00:27-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "A coin guide covering levels 1 through 100."
+    },
+    {
+      "id": "eREdVxZAlHM",
+      "title": "I'm Giving Away 890 Barn Expansion Materials — 10 Winners! (Hay Day Giveaway)",
+      "category": "Barn and Silo Expansion",
+      "uploadDate": "2026-06-19T05:00:28-07:00",
+      "description": "I am giving away a total of 890 Barn Expansion Materials split between 10 lucky winners — that is 89 BEMs each! This giveaway runs for 7 days so make sure you enter before time runs out."
+    },
+    {
+      "id": "qd20-HXrZz8",
+      "title": "🎵 Make Music & Claim 5 Free Gems in Hay Day! 💎",
+      "category": "Events and Updates",
+      "uploadDate": "2026-06-18T01:52:19-07:00",
+      "description": "Learn how to make music and claim 5 free gems in Hay Day! 💎🎵"
+    },
+    {
+      "id": "9FemiEs5BAE",
+      "title": "🎁 All 13 Greg's Gifts Locations  + Update Teaser!",
+      "category": "Events and Updates",
+      "uploadDate": "2026-06-16T04:40:16-07:00",
+      "description": "🎁 In this video, I'll show all 13 Greg's Gift Locations in Hay Day!"
+    },
+    {
+      "id": "S_LZwMLFPdY",
+      "title": "💰 Best Coin & XP Method? Harvesting 1,046 Cacao Trees in Hay Day",
+      "category": "Coin Making",
+      "uploadDate": "2026-06-11T04:30:33-07:00",
+      "description": "Harvesting 523 cacao trees on my Baby Farm in Hay Day! 🌴🚜"
+    },
+    {
+      "id": "mqJvVf-YaMw",
+      "title": "Hay Day Booster Storage Guide 2026 | Store More Boosters & Save Diamonds",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-06-08T05:30:37-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Want to store more boosters and save diamonds in Hay Day? 🌾"
+    },
+    {
+      "id": "hAvuop5ri1M",
+      "title": "Missing Out on Vouchers? Here's Every Method in Hay Day",
+      "category": "Vouchers",
+      "uploadDate": "2026-05-25T04:30:19-07:00",
+      "playlistId": "PLIB4DUS-DnoU"
+    },
+    {
+      "id": "2n2Vm-sh1Fc",
+      "title": "Hay Day: Do This Every Day to Grow Faster",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-05-14T04:45:48-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "If your Hay Day farm feels like it's growing too slow — this is the video that fixes that. 🌾"
+    },
+    {
+      "id": "78K2grETLMw",
+      "title": "Hay Day Trading Guide 💰 Secret Coin Method!",
+      "category": "Coin Making",
+      "uploadDate": "2026-04-27T04:30:05-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "A look at trading as a way to earn coins."
+    },
+    {
+      "id": "ZiHAFyUKEl8",
+      "title": "Level 122 Unlocked in Hay Day 🏆 Rewards + Next Goal",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-04-22T21:43:23-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I finally reached Level 122 in Hay Day after a long grind! 🎉 In this video I show the level up moment, new unlocks, rewards, and what’s next for my farm. Road to higher levels continues! 🚜🔥"
+    },
+    {
+      "id": "qwitZfyySmw",
+      "title": "Best Baby Farm Strategy for BEMS in Hay Day (2026)",
+      "category": "Baby Farm",
+      "uploadDate": "2026-04-18T08:23:37-07:00",
+      "playlistId": "PLB9a3_L-4opg",
+      "description": "A baby farm strategy for barn expansion materials."
+    },
+    {
+      "id": "owmNKDOv_NM",
+      "title": "You’re Fishing WRONG in Hay Day 😱 (Catch ALL 43 Fish FAST)",
+      "category": "Fishing",
+      "uploadDate": "2026-04-13T22:23:48-07:00",
+      "playlistId": "PLwGs56O4X7DY_eIPTRXFeA1xdrNL4dQ1N",
+      "description": "Want to complete the Fish Book in Hay Day and collect all 430 gems?"
+    },
+    {
+      "id": "xT8bTn9uIOc",
+      "title": "You’re Fishing WRONG in Hay Day 😱 (Full Mechanics Explained)",
+      "category": "Fishing",
+      "uploadDate": "2026-04-12T05:03:42-07:00",
+      "playlistId": "PLwGs56O4X7DY_eIPTRXFeA1xdrNL4dQ1N",
+      "description": "A walkthrough of Hay Day fishing mechanics."
+    },
+    {
+      "id": "2P9bjZxLpzs",
+      "title": "LEVEL 121 UNLOCKED Hay Day! 😱 Nurture Event Rewards INSANE!",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-04-09T03:02:47-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "🎉 I finally reached Level 121 in Hay Day!"
+    },
+    {
+      "id": "omgmHVsZvZw",
+      "title": "The Only Wheating Guide You'll Ever Need | Hay Day Tips",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-04-04T07:20:58-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "🌾 Everything you need to know about wheating in Hay Day"
+    },
+    {
+      "id": "4Pd9PSvn80E",
+      "title": "LEVEL 120 UNLOCKED! 😱 Biggest Upgrade Yet in Hay Day",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-04-03T02:24:29-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "LEVEL 120 UNLOCKED! 😱🔥"
+    },
+    {
+      "id": "bAqkDIu1yL0",
+      "title": "Level 119 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-03-31T02:12:40-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Just reached Level 119 in Hay Day! 🌟 In this video, I’ll show you how I got there, share some quick XP tips, and showcase smooth, efficient gameplay. Whether you’re pushing for the next level or just love watching clean Hay Day progression—this one’s for you!"
+    },
+    {
+      "id": "45sn69xWix8",
+      "title": "Don’t Waste Diamonds! 💎 Upgrade THESE Machines First in Hay Day 😱",
+      "category": "Hay Day Tips and Tricks",
+      "uploadDate": "2026-03-24T03:42:14-07:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Are you wasting diamonds on the wrong machines in Hay Day?"
+    },
+    {
+      "id": "SppSKNhXsU8",
+      "title": "LEVEL 118 UNLOCKED! 🚀 Fast XP Grind in Hay Day",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-03-19T02:10:30-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I finally reached LEVEL 118 in Hay Day! 🚀"
+    },
+    {
+      "id": "KSJAv16lSkg",
+      "title": "Level 117 UNLOCKED! 🔥 My Hay Day Progress & XP Strategy",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-03-17T10:07:42-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I finally reached LEVEL 117 in Hay Day! 🚀"
+    },
+    {
+      "id": "r53Mbp-1h3k",
+      "title": "How I Finish 10 Derby Tasks in 1 Day 🏆 | Hay Day Derby Strategy",
+      "category": "Derby",
+      "uploadDate": "2026-03-13T05:02:31-07:00",
+      "playlistId": "PLwGs56O4X7DbQmwXENCfDmPkWJVWoX8lI",
+      "description": "In this Hay Day Derby Guide 2026, I show you the exact preparation strategy I use to finish all 10 Derby tasks in just one day."
+    },
+    {
+      "id": "97m83n73SdA",
+      "title": "Hay Day Level 116 Unlocked! 🚀 | What New Things Do We Get?",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-03-07T00:44:23-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "🚜 Level 116 Unlocked in Hay Day!"
+    },
+    {
+      "id": "JtSvie2tO6s",
+      "title": "Hay Day 2× Visitor Event Strategy 💰 | I Made Millions of Coins in One Day!",
+      "category": "Coin Making",
+      "uploadDate": "2026-03-05T02:55:38-08:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "#HayDay #HayDayTips #HayDayCoins"
+    },
+    {
+      "id": "AO5UdcOTGP0",
+      "title": "You’re Using Your Baby Farm WRONG! 😱 Hay Day PRO Strategy Guide 2026",
+      "category": "Baby Farm",
+      "uploadDate": "2026-02-26T03:16:20-08:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "Most players create a baby farm in Hay Day…"
+    },
+    {
+      "id": "pvhHotrM7cw",
+      "title": "Level 115 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾 |",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-02-24T05:05:16-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Just reached Level 114 in Hay Day! 🌟 In this video, I unlock the Waffle Maker, share some quick XP tips, and showcase smooth, efficient gameplay. Whether you’re pushing for the next level or just love watching clean Hay Day progression — this one’s for you!"
+    },
+    {
+      "id": "jQwSBahpcYU",
+      "title": "Hay Day Baby Farm Guide 2026 🐣 | Create Multiple Farms with ONE Email",
+      "category": "Baby Farm",
+      "uploadDate": "2026-02-21T05:42:07-08:00",
+      "playlistId": "PLB9a3_L-4opg",
+      "description": "How to create multiple farms using one email address."
+    },
+    {
+      "id": "-J09mDbgQS4",
+      "title": "Level 114 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾 | Waffle Maker",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-02-15T04:48:06-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Just reached Level 114 in Hay Day! 🌟 In this video, I unlock the Waffle Maker, share some quick XP tips, and showcase smooth, efficient gameplay. Whether you’re pushing for the next level or just love watching clean Hay Day progression — this one’s for you!"
+    },
+    {
+      "id": "hZAH952_M9A",
+      "title": "Hay Day Diamonds Guide 2026 💎 | 11 BEST Legit Ways to Get FREE Diamonds Fast!",
+      "category": "Events and Updates",
+      "uploadDate": "2026-02-13T04:45:43-08:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "#HayDay #HayDayTips #HayDayDiamonds"
+    },
+    {
+      "id": "i1WlbY1K2Mw",
+      "title": "Your Derby Average Score is Killing You (Here's Why)",
+      "category": "Derby",
+      "uploadDate": "2026-02-10T02:02:39-08:00",
+      "playlistId": "PLwGs56O4X7DbQmwXENCfDmPkWJVWoX8lI",
+      "description": "#HayDay #HayDayDerby #HayDayTips"
+    },
+    {
+      "id": "r1ZKr3C_IVs",
+      "title": "Level 113 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾| 2× truck order event",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-02-03T10:10:28-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Just reached Level 113 in Hay Day! 🌟 In this video, I’ll show you how I got there, share some quick XP tips, and showcase smooth, efficient gameplay. Whether you’re pushing for the next level or just love watching clean Hay Day progression—this one’s for you!"
+    },
+    {
+      "id": "0JPKl5WPlfI",
+      "title": "Hay Day Barn Guide 2026 🚜 | Stop Being FULL! Fix Your Storage FAST!",
+      "category": "Barn and Silo Expansion",
+      "uploadDate": "2026-01-31T11:19:46-08:00",
+      "playlistId": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "description": "#HayDay #HayDayTips #HayDayBarn"
+    },
+    {
+      "id": "ruuvX2gb_1c",
+      "title": "Master Every Derby Type Before Your Next Race 🐰",
+      "category": "Derby",
+      "uploadDate": "2026-01-25T06:20:19-08:00",
+      "playlistId": "PLwGs56O4X7DbQmwXENCfDmPkWJVWoX8lI",
+      "description": "0:00 Introduction"
+    },
+    {
+      "id": "8_fLBpCHL_Q",
+      "title": "Level 112 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾 | Hay Day Progress & Tip",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-01-22T06:30:48-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I finally reached Level 112 in Hay Day 🎉"
+    },
+    {
+      "id": "8cuk5cTu80E",
+      "title": "Hay Day Derby Guide 2026 🏇 | EP 1 – Basics, Tasks, Points & Leagues",
+      "category": "Derby",
+      "uploadDate": "2026-01-18T00:06:46-08:00",
+      "playlistId": "PLwGs56O4X7DbQmwXENCfDmPkWJVWoX8lI",
+      "description": "#HayDay #HayDayDerby #HayDayTips"
+    },
+    {
+      "id": "L67tAgHy6Ls",
+      "title": "Level 34 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾| Farm Progress & Unlocks",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-01-13T01:34:44-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "In this video, I reached Level 34 in Hay Day 🚜🌾"
+    },
+    {
+      "id": "Cwre2NaKQuM",
+      "title": "Level 111 UNLOCKED! 🚀 Fast XP Grind  | Hay Day Milestone 🌾 😱 Fast XP Tips During 2× Truck Event",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-01-06T13:00:44-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "#HayDay #HayDayXP #HayDayTruckEvent #HayDayLevel111 #HayDayTips #HayDayGameplay #FastXP #HayDayGuide #ClashNFarm"
+    },
+    {
+      "id": "-G8uzwyR1cM",
+      "title": "Reaching Level 110 Fast | Hay Day XP Tips & New Machine 🚀",
+      "category": "XP and Level Up",
+      "uploadDate": "2026-01-01T04:37:33-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "#HayDay #HayDayLevel110 #HayDayXP"
+    },
+    {
+      "id": "m5f62gyNonE",
+      "title": "Finally Hit Level 109! Fast XP Tips & Derby Rewards 🚀",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-12-23T06:09:37-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I finally reached Level 109 in Hay Day 🎉"
+    },
+    {
+      "id": "SjOe_ad_ezo",
+      "title": "Level 32 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-12-13T22:10:27-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Finally reached Level 32 in Hay Day 🎉"
+    },
+    {
+      "id": "4YINEE1vEG8",
+      "title": "Level 108 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾  |  Coin Tips",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-12-10T20:05:40-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Hey farmers! 👋 In today’s Hay Day video, I finally reached Level 108 🎉 and played the 2× Coin Event with Derby Tasks for massive rewards!"
+    },
+    {
+      "id": "zo73-86rnYY",
+      "title": "Level 107 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-11-24T06:26:23-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Hey farmers! 👋 In today’s Hay Day video, I reached Level 107 🎉 and collected my Chill Bunny Derby rewards 🐰🎁."
+    },
+    {
+      "id": "JqEklYgxf2g",
+      "title": "Level 106 UNLOCKED! 🚀 Fast XP Grind  | Hay Day Milestone 🌾 | Fastest Derby Tasks 🏆",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-11-13T02:44:23-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Hey farmers! 👋 In today’s Hay Day video, I’ve reached Level 106 🎉 and jumped right into the Derby to complete some of the fastest tasks for quick points and rewards."
+    },
+    {
+      "id": "WvY_V6MFIZA",
+      "title": "Level 105 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾 | Collecting Ghosts 🎃🚜",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-10-26T09:01:00-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Hey farmers! 👋 In today’s Hay Day video, I’ve reached Level 105 🎉 and jumped right into the Decoration Event ✨ while collecting spooky ghosts 👻 around the farm!"
+    },
+    {
+      "id": "eayhxM9V3kQ",
+      "title": "Level 104 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Unlocking Guava Tree 🍈 & Farm Progress 🚜✨",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-10-16T11:29:35-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Hey farmers! 👋 In today’s Hay Day video, I’ve officially reached Level 104! 🎉"
+    },
+    {
+      "id": "gsodMn2Rlnc",
+      "title": "Level 103 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-09-24T08:16:07-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "In this"
+    },
+    {
+      "id": "vbJNHk7WVeI",
+      "title": "Level 102 REACHED! 🚀 Fast XP Grind Strategy | Hay Day 🌾",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-09-14T10:29:16-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Another exciting milestone in Hay Day! 🚜✨"
+    },
+    {
+      "id": "y0HCOm1nwK4",
+      "title": "Level 101 UNLOCKED! 🚀 Fast XP Grind  | Hay Day Milestone 🌾 | Sanctuary Design Festival 🦒",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-08-25T01:33:27-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "We’ve officially reached Level 101 in Hay Day! 💯✨"
+    },
+    {
+      "id": "R1Wynq9t7tc",
+      "title": "Level 100 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-08-19T12:23:49-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I finally reached Level 100 in Hay Day! 💯✨"
+    },
+    {
+      "id": "2H1e3_PkYEE",
+      "title": "Level 99 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾 | Fudge Shop Unlocked 🍫",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-08-03T05:32:08-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I’ve officially hit Level 99 in Hay Day! 🎉"
+    },
+    {
+      "id": "Ah2OilbEom0",
+      "title": "Level 98 UNLOCKED! 🚀 Fast XP Grind | Hay Day Milestone 🌾 | 2× XP Truck Event Grinding",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-07-22T09:43:19-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Just hit Level 98 in Hay Day! 🚜 I'm grinding hard during the 2× XP Truck Event to gain fast experience and keep pushing up. If you're trying to level up quickly, this video has all the tips and real gameplay action!\""
+    },
+    {
+      "id": "DPlThN5i69g",
+      "title": "Level 97 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone 🌾",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-07-18T05:13:36-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "Just reached Level 97 in Hay Day! 🌟 In this video, I’ll show you how I got there, share some quick XP tips, and showcase smooth, efficient gameplay. Whether you’re pushing for the next level or just love watching clean Hay Day progression—this one’s for you!"
+    },
+    {
+      "id": "0KtEWMNWRAg",
+      "title": "Level 96 unlocked |🚀 Fast XP Tricks + 320 Point Derby Grind | Hay Day Pro Gameplay 🔥",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-07-08T22:05:07-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj"
+    },
+    {
+      "id": "D7jMPjZHaH0",
+      "title": "Level 92 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | 1st Rank in Power Bunny Derby!",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-03-21T15:11:29-07:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj"
+    },
+    {
+      "id": "3LdgwWhBGDg",
+      "title": "Level 91 UNLOCKED! 🚀 Fast XP Grind & Smooth Gameplay | Hay Day Milestone | 2nd Place in Derby 🏆🎁",
+      "category": "XP and Level Up",
+      "uploadDate": "2025-02-10T04:26:32-08:00",
+      "playlistId": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "description": "I just reached Level 91 in Hay Day! 🚀 In this video, I’ll share tips & tricks to level up faster, plus collect rewards for finishing 2nd place in the Champions League Derby! 🏆🎁 Don't miss out—watch till the end for pro strategies!"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "PLJ9Yzpzz-XuI",
+      "title": "Hay Day Farm Helpers Guide – Rose, Ernest & Angus"
+    },
+    {
+      "id": "PLIB4DUS-DnoU",
+      "title": "Hay Day Voucher Guide – Tips & Tricks"
+    },
+    {
+      "id": "PLB9a3_L-4opg",
+      "title": "Hay Day Baby Farm Guide – Complete Strategy"
+    },
+    {
+      "id": "PLwGs56O4X7DY_eIPTRXFeA1xdrNL4dQ1N",
+      "title": "Hay Day Fishing Guide – Fish, Mussels & Pearls"
+    },
+    {
+      "id": "PLwGs56O4X7DbQmwXENCfDmPkWJVWoX8lI",
+      "title": "Hay Day Derby Guide 2026 | Complete Derby Tips & Strategies"
+    },
+    {
+      "id": "PLwGs56O4X7DZfm0wWnGCSwvT2IXwIO6Rj",
+      "title": "Hay Day Level Up Journey | Level 1 to High-Level Farming"
+    },
+    {
+      "id": "PLwGs56O4X7DaQQIa-j4sqo6ICd0dvAAvU",
+      "title": "Hay Day Tips & Tricks 2026 🌾 | Level Up & Get Rich FAST"
+    }
+  ]
+}

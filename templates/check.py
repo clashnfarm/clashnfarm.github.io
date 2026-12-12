@@ -1,7 +1,7 @@
 """Run from any directory with Python 3. Checks generated site consistency."""
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 from xml.etree import ElementTree
 import json
 
@@ -46,6 +46,10 @@ for file in ROOT.rglob("*.html"):
     assert desc and desc not in descriptions, url
     descriptions.add(desc)
     assert sum(t=="h1" for t,a in p.tags)==1, url
+    for node in p.nodes:
+        if node["@type"] == "VideoObject":
+            video_id, = parse_qs(urlsplit(node["url"]).query)["v"]
+            assert node.get("embedUrl") == "https://www.youtube.com/embed/" + video_id, url
     types = {n["@type"] for n in p.nodes}
     assert types & {"WebPage","ProfilePage"}, url
     assert ("BreadcrumbList" in types) == (url != BASE), url

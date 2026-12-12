@@ -34,7 +34,7 @@ function page(label,title,description,body,listed=[]){
  if(label==='About')entity.mainEntity={'@id':person['@id']};
  const graph=[entity,website,person];
  if(route)graph.push({'@type':'BreadcrumbList',itemListElement:[['Home',base],[missing?'Page not found':label,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))});
- for(const v of listed.filter(v=>v.uploadDate)){graph.push({'@type':'VideoObject',name:v.title,description:v.description||v.title,thumbnailUrl:thumb(v),uploadDate:v.uploadDate,url:watch(v),creator:{'@id':person['@id']}});}
+ for(const v of listed.filter(v=>v.uploadDate)){graph.push({'@type':'VideoObject',name:v.title,description:v.description||v.title,thumbnailUrl:thumb(v),uploadDate:v.uploadDate,url:watch(v),embedUrl:"https://www.youtube.com/embed/"+v.id,creator:{'@id':person['@id']}});}
  const logo=site.logo?`<img class="logo" src="${prefix+esc(site.logo)}" alt="">`:'';
  const image=site.shareImage?new URL(site.shareImage,base).href:listed.length?thumb(listed[0]):'';
  const file=missing?route:route+'index.html';
